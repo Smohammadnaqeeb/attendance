@@ -1,0 +1,61 @@
+:root{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --accent:#2b6cb0;
+  --muted:#666;
+}
+
+*{box-sizing:border-box;font-family:Segoe UI, Roboto, Arial, sans-serif}
+body{margin:0;background:var(--bg);color:#111}
+.container{max-width:980px;margin:28px auto;padding:18px}
+.card{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 6px 20px rgba(17,24,39,0.06);margin-bottom:18px}
+h1{text-align:center;margin:6px 0 18px}
+
+/* Setup row */
+#setup{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+#setup label{display:flex;align-items:center;gap:8px;margin:0}
+input[type=date],select{padding:8px;border-radius:6px;border:1px solid #d1d5db;background:#fff}
+
+
+/* Table styles */
+table{width:100%;border-collapse:collapse;margin-top:14px;background:transparent}
+th,td{padding:12px 10px;border-bottom:1px solid #eef2f7;text-align:left;vertical-align:middle}
+thead th{background:transparent;color:#0f172a;font-weight:600}
+tbody tr:hover{background:#fbfdff}
+
+/* Radio labels */
+label input[type=radio]{margin-right:6px}
+
+/* Buttons */
+button{background:var(--accent);border:none;color:#fff;padding:10px 14px;border-radius:8px;cursor:pointer;margin-right:8px;font-weight:600}
+button.secondary{background:#6b7280}
+button:disabled{opacity:0.6;cursor:not-allowed}
+
+.hidden{display:none}
+.message{margin-top:12px;color:var(--muted)}
+
+/* Summary */
+#summary .subject{padding:8px;border-bottom:1px solid #f1f5f9}
+.summary-grid{display:grid;grid-template-columns:1fr 90px 90px 120px;gap:8px;align-items:center}
+.summary-grid .head{font-weight:700;color:#111827}
+
+/* Badges */
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;font-weight:700;font-size:13px}
+.badge.present{background:#def7ec;color:#027a48}
+.badge.absent{background:#fee2e2;color:#b91c1c}
+
+/* Responsive */
+@media (max-width:640px){
+  .container{padding:12px}
+  .summary-grid{grid-template-columns:1fr 70px 70px 90px}
+  th,td{padding:10px}
+  #setup{flex-direction:column;align-items:stretch}
+}
+
+/* Records table */
+#recordsArea{margin-top:14px}
+#recordsTable{width:100%;border-collapse:collapse;margin-top:10px}
+#recordsTable th,#recordsTable td{padding:10px;border-bottom:1px solid #eef2f7}
+.records-actions{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+
+
